@@ -135,7 +135,7 @@
       <code>Unity / Godot</code> • <code>Serious Game</code> • <code>Survival</code>
     </td>
     <td valign="top">
-      <i>[Tulis deskripsi singkat Game ke-4 kamu di sini. Jelaskan bagaimana kamu menggunakan Luau di Roblox Studio untuk membuat sistem gameplay, UI, dan server-client logic.]</i><br/><br/>
+      <i>WIP</i><br/><br/>
       <code>Roblox Studio</code> • <code>Luau</code> • <code>Gameplay Logic</code>
     </td>
   </tr>
