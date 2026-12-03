@@ -123,7 +123,7 @@
   </tr>
   <tr>
    <td align="center">
-  <img src="./lone-wolf-gameplay.gif" alt="Lone Wolf Gameplay" width="100%"/>
+  <img src="LoneWolf V1.gif" alt="LoneWolf - Gameplay" width="100%"/>
 </td>
     <td align="center">
       <img src="https://via.placeholder.com/640x360/090d16/00f7ff?text=Roblox+Project+Screenshot" alt="Roblox Game Project" width="100%"/>
