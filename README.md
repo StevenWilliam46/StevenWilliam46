@@ -170,7 +170,7 @@
   </tr>
   <tr>
     <td align="center"><b>02</b></td>
-    <td><b>Top-Down 2D RPG — GDD</b></td>
+    <td><b>The Last Knight of Camelot — GDD</b></td>
     <td>2D RPG / Godot Engine</td>
     <td>Game Designer & Game Developer</td>
     <td align="center"><a href="LINK_GDD_2"><b>📄 Open GDD</b></a></td>
@@ -184,9 +184,9 @@
   </tr>
   <tr>
     <td align="center"><b>04</b></td>
-    <td><b>[Nama Game 4] — GDD</b></td>
-    <td>[Genre] / Roblox (Luau)</td>
-    <td>Game Programmer</td>
+    <td><b>Last Mile — GDD</b></td>
+    <td>Horror / Roblox (Luau)</td>
+    <td>Game Designer & Game Developer</td>
     <td align="center"><a href="LINK_GDD_4"><b>📄 Open GDD</b></a></td>
   </tr>
 </table>
