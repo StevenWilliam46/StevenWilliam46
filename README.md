@@ -91,8 +91,8 @@
       <img src="https://via.placeholder.com/640x360/090d16/00f7ff?text=Oddyseus+Screenshot" alt="Oddyseus Journey's End" width="100%"/>
     </td>
     <td align="center">
-      <img src="https://via.placeholder.com/640x360/090d16/00f7ff?text=2D+Top-Down+RPG" alt="2D Top-Down RPG" width="100%"/>
-    </td>
+  <img src="./TheLastKnightofCamelot.gif" alt="The Last Knight Of Camelot Gameplay" width="100%"/>
+</td>
   </tr>
   <tr>
     <td valign="top">
