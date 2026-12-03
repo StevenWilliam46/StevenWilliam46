@@ -173,7 +173,7 @@
     <td><b>The Last Knight of Camelot — GDD</b></td>
     <td>2D RPG / Godot Engine</td>
     <td>Game Designer & Game Developer</td>
-    <td align="center"><a href="LINK_GDD_2"><b>📄 Open GDD</b></a></td>
+    <td align="center"><a href="https://docs.google.com/document/d/1rGrNHMCa2-Gxga-Cb3QtVqwE130dbatTuyC7lKR07ak/edit?usp=sharing"><b>📄 Open GDD</b></a></td>
   </tr>
   <tr>
     <td align="center"><b>03</b></td>
