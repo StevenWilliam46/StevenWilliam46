@@ -172,14 +172,14 @@
     <td align="center"><b>02</b></td>
     <td><b>Top-Down 2D RPG — GDD</b></td>
     <td>2D RPG / Godot Engine</td>
-    <td>Solo Developer</td>
+    <td>Game Designer & Game Developer</td>
     <td align="center"><a href="LINK_GDD_2"><b>📄 Open GDD</b></a></td>
   </tr>
   <tr>
     <td align="center"><b>03</b></td>
     <td><b>Lone Wolf — GDD</b></td>
     <td>Survival / Serious Game</td>
-    <td>Game Programmer</td>
+    <td>Game Designer & Game Developer</td>
     <td align="center"><a href="https://docs.google.com/document/d/1yt4N3GxEexi7qziuv3MC_DR7ghOgB6GnRbLyYkFEmtw/edit?usp=sharing"><b>📄 Open GDD</b></a></td>
   </tr>
   <tr>
