@@ -177,10 +177,10 @@
   </tr>
   <tr>
     <td align="center"><b>03</b></td>
-    <td><b>Space Survival Serious Game — GDD</b></td>
+    <td><b>Lone Wolf — GDD</b></td>
     <td>Survival / Serious Game</td>
     <td>Game Programmer</td>
-    <td align="center"><a href="LINK_GDD_3"><b>📄 Open GDD</b></a></td>
+    <td align="center"><a href="https://docs.google.com/document/d/1yt4N3GxEexi7qziuv3MC_DR7ghOgB6GnRbLyYkFEmtw/edit?usp=sharing"><b>📄 Open GDD</b></a></td>
   </tr>
   <tr>
     <td align="center"><b>04</b></td>
