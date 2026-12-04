@@ -31,7 +31,7 @@
     <td width="58%" valign="top">
       <h3>🧑‍💻 Bio</h3>
       <p>
-        Hello! I'm <b>Steven William</b>, a 5th-semester student at <b>BINUS University</b>, majoring in the <b>Game Application and Technology</b> stream.
+        Hello! I'm <b>Steven William</b>, a 5th-semester student at <b>BINUS University</b>, majoring in <b>Computer Science</b> with a stream in <b>Game Application and Technology</b>.
       </p>
       <p>
         Whether working with a team or solo, I always take on the role of <b>Game Programmer</b>, building core game logic and interactive systems using <b>C# with OOP principles</b>, <b>Luau</b>, and <b>GDScript</b>.
@@ -50,6 +50,7 @@
         <tr><td>🏷️ <b>ALIAS</b></td><td>AceSaga99</td></tr>
         <tr><td>🏰 <b>GUILD</b></td><td>BINUS University</td></tr>
         <tr><td>📚 <b>LEVEL</b></td><td>Semester 5</td></tr>
+        <tr><td>🎓 <b>MAJOR</b></td><td>Computer Science</td></tr>
         <tr><td>🧭 <b>STREAM</b></td><td>Game &amp; App Tech</td></tr>
         <tr><td>⚔️ <b>CLASS</b></td><td>Game Programmer</td></tr>
         <tr><td>📍 <b>BASE</b></td><td>Indonesia 🇮🇩</td></tr>
