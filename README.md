@@ -196,6 +196,34 @@
 
 ---
 
+<!-- ===================== ADDITIONAL INFO ===================== -->
+## 🎙️ Additional Information — Side Quests
+
+Before focusing on game development, I was an **active live streamer**, which gave me a player-side view of game design, community engagement, and what keeps an audience hooked.
+
+<table>
+  <tr>
+    <th width="50%">🚓 GTA V Roleplay Streamer</th>
+    <th width="50%">🔪 Dead by Daylight Streamer</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/Platform-Live_Stream-6D28D9?style=flat-square&labelColor=0B0F17" />
+      <img src="https://img.shields.io/badge/Server-PRIME_Roleplay_Indonesia-0E7490?style=flat-square&labelColor=0B0F17" />
+      <br/><br/>
+      Regularly streamed <b>Grand Theft Auto V</b> roleplay on the <b>PRIME Roleplay Indonesia</b> server, playing in character and interacting live with the community.
+    </td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/Platform-TikTok_Live-000000?style=flat-square&logo=tiktok&logoColor=white&labelColor=0B0F17" />
+      <img src="https://img.shields.io/badge/Game-Dead_by_Daylight-7F1D1D?style=flat-square&labelColor=0B0F17" />
+      <br/><br/>
+      Streamed <b>Dead by Daylight</b> on <b>TikTok Live</b>, an asymmetric horror game that later inspired my interest in horror game design, such as <i>Last Mile</i>.
+    </td>
+  </tr>
+</table>
+
+---
+
 <!-- ===================== CONTACT ===================== -->
 ## 📬 Insert Coin — Contact Info
 
