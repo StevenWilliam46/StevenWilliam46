@@ -208,7 +208,7 @@ Before focusing on game development, I was an **active live streamer**, which ga
   </tr>
   <tr>
     <td valign="top">
-      <img src="https://img.shields.io/badge/Platform-Live_Stream-6D28D9?style=flat-square&labelColor=0B0F17" />
+      <a href="https://www.youtube.com/@acesaga9955"><img src="https://img.shields.io/badge/Platform-YouTube_Live-991B1B?style=flat-square&logo=youtube&logoColor=white&labelColor=0B0F17" /></a>
       <img src="https://img.shields.io/badge/Server-PRIME_Roleplay_Indonesia-0E7490?style=flat-square&labelColor=0B0F17" />
       <br/><br/>
       Regularly streamed <b>Grand Theft Auto V</b> roleplay on the <b>PRIME Roleplay Indonesia</b> server, playing in character and interacting live with the community.
