@@ -15,7 +15,7 @@
 
 <a href="mailto:stevenwilliam6011@gmail.com"><img src="https://img.shields.io/badge/Email-090D16?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/steven-william-168033440/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://github.com/AceSaga99"><img src="https://img.shields.io/badge/GitHub-090D16?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://github.com/StevenWilliam46"><img src="https://img.shields.io/badge/GitHub-090D16?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://acesaga99.itch.io"><img src="https://img.shields.io/badge/itch.io-090D16?style=for-the-badge&logo=itchdotio&logoColor=FA5C5C" alt="itch.io" /></a>
 <a href="https://www.youtube.com/@acesaga9955"><img src="https://img.shields.io/badge/YouTube-090D16?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>
 
@@ -195,6 +195,17 @@
 | **02** | 🗡️ **The Last Knight of Camelot** | 2D RPG · Godot Engine | Game Designer & Developer | [📄 Open GDD](https://docs.google.com/document/d/1rGrNHMCa2-Gxga-Cb3QtVqwE130dbatTuyC7lKR07ak/edit?usp=sharing) |
 | **03** | 🐺 **Lone Wolf** | Action RPG · Serious Game | Game Designer & Developer | [📄 Open GDD](https://docs.google.com/document/d/1yt4N3GxEexi7qziuv3MC_DR7ghOgB6GnRbLyYkFEmtw/edit?usp=sharing) |
 | **04** | 👻 **Last Mile** | Horror · Roblox (Luau) | Game Designer & Developer | [📄 Open GDD](LINK_GDD_4) |
+
+---
+
+<!-- ===================== ACTIVITY ===================== -->
+## 📈 Activity
+
+<div align="center">
+  <a href="https://github.com/StevenWilliam46">
+    <img src="./assets/activity.svg" alt="GitHub activity of StevenWilliam46" width="100%" />
+  </a>
+</div>
 
 ---
 
