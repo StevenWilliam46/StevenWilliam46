@@ -53,7 +53,7 @@
         <tr><td>🎓 <b>MAJOR</b></td><td>Computer Science</td></tr>
         <tr><td>🧭 <b>STREAM</b></td><td>Game &amp; App Tech</td></tr>
         <tr><td>⚔️ <b>CLASS</b></td><td>Game Programmer</td></tr>
-        <tr><td>📍 <b>BASE</b></td><td>Indonesia 🇮🇩</td></tr>
+        <tr><td>📍 <b>BASE</b></td><td>Jakarta / Bandung, Indonesia 🇮🇩</td></tr>
       </table>
     </td>
   </tr>
