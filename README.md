@@ -1,116 +1,132 @@
+<!-- ===================== HEADER ===================== -->
 <div align="center">
-  <img src="https://img.shields.io/badge/●_PLAYER_1_READY-OPEN_FOR_GAME_DEV_ROLES-10B981?style=for-the-badge&labelColor=090D16" alt="Player Ready" />
-  <br/><br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Steven+William+%F0%9F%91%8B;%3CGame+Programmer+%26+Developer+%2F%3E;Unity+(C%23)+%7C+Godot+(GDScript)+%7C+Roblox+(Luau)" alt="Typing Banner" />
-  <br/>
-  <p>
-    <a href="mailto:emailkamu@example.com"><img src="https://img.shields.io/badge/📩_Email_Me-1F2937?style=for-the-badge&logoColor=white" alt="Email" /></a>
-    <a href="https://github.com/AceSaga99"><img src="https://img.shields.io/badge/💻_GitHub-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-    <a href="https://acesaga99.itch.io"><img src="https://img.shields.io/badge/🎮_itch.io-1F2937?style=for-the-badge&logo=itch.io&logoColor=FA5C5C" alt="itch.io" /></a>
-    <a href="https://www.youtube.com/@acesaga9955"><img src="https://img.shields.io/badge/📺_YouTube-1F2937?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>
-  </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,50:0E2A3A,100:00F7FF&height=200&section=header&text=Steven%20William&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Game%20Programmer%20%E2%80%A2%20AceSaga99&descSize=18&descAlignY=56" width="100%" alt="Header" />
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Steven+William+%F0%9F%91%8B;%3CGame+Programmer+%26+Developer+%2F%3E;Unity+(C%23)+%7C+Godot+(GDScript)+%7C+Roblox+(Luau)" alt="Typing Banner" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/●_PLAYER_1_READY-OPEN_FOR_GAME_DEV_ROLES-10B981?style=for-the-badge&labelColor=090D16" alt="Player Ready" />
+
+<br/><br/>
+
+<a href="mailto:stevenwilliam6011@gmail.com"><img src="https://img.shields.io/badge/Email-090D16?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/steven-william-168033440/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://github.com/AceSaga99"><img src="https://img.shields.io/badge/GitHub-090D16?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://acesaga99.itch.io"><img src="https://img.shields.io/badge/itch.io-090D16?style=for-the-badge&logo=itchdotio&logoColor=FA5C5C" alt="itch.io" /></a>
+<a href="https://www.youtube.com/@acesaga9955"><img src="https://img.shields.io/badge/YouTube-090D16?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>
+
 </div>
 
----
+<br/>
 
-## 👾 About Me & Player Profile
+<!-- ===================== ABOUT ===================== -->
+## 👾 Player Profile
 
 <table>
   <tr>
     <td width="58%" valign="top">
       <h3>🧑‍💻 Bio</h3>
       <p>
-        Hello, my name is <b>Steven William</b>, a 5th-semester student from <b>BINUS University</b> currently taking a streaming major in <b>Game Application and Technology</b>.
+        Hello! I'm <b>Steven William</b>, a 5th-semester student at <b>BINUS University</b>, majoring in the <b>Game Application and Technology</b> stream.
       </p>
       <p>
-        During my journey making games—both with my teammates and solo—I always take on the role of <b>Game Programmer</b>. The programming languages I use to build games are <b>C# using OOP concepts</b> and <b>Luau</b> (along with <b>GDScript</b>) to craft core game logic and interactive functions.
+        Whether working with a team or solo, I always take on the role of <b>Game Programmer</b>, building core game logic and interactive systems using <b>C# with OOP principles</b>, <b>Luau</b>, and <b>GDScript</b>.
       </p>
       <p>
-        I have hands-on development experience across industry and indie GameDev engines including <b>Unity</b>, <b>Godot Engine</b>, and <b>Roblox Studio</b>.
+        I have hands-on experience shipping projects in <b>Unity</b>, <b>Godot Engine</b>, and <b>Roblox Studio</b>.
+      </p>
+      <p>
+        🎯 <b>Currently:</b> looking for game programming internship / junior roles.
       </p>
     </td>
     <td width="42%" valign="top">
       <h3>📊 Player Stats</h3>
       <table>
-        <tr>
-          <td><b>PLAYER_NAME</b></td>
-          <td>Steven William</td>
-        </tr>
-        <tr>
-          <td><b>ALIAS</b></td>
-          <td>AceSaga99</td>
-        </tr>
-        <tr>
-          <td><b>GUILD</b></td>
-          <td>BINUS University (Sem 5)</td>
-        </tr>
-        <tr>
-          <td><b>STREAMING</b></td>
-          <td>Game &amp; App Tech</td>
-        </tr>
-        <tr>
-          <td><b>MAIN_CLASS</b></td>
-          <td>Game Programmer</td>
-        </tr>
-        <tr>
-          <td><b>LANGUAGES</b></td>
-          <td>C# (OOP), Luau, GDScript</td>
-        </tr>
-        <tr>
-          <td><b>ENGINES</b></td>
-          <td>Unity, Godot, Roblox</td>
-        </tr>
+        <tr><td>🎮 <b>PLAYER</b></td><td>Steven William</td></tr>
+        <tr><td>🏷️ <b>ALIAS</b></td><td>AceSaga99</td></tr>
+        <tr><td>🏰 <b>GUILD</b></td><td>BINUS University</td></tr>
+        <tr><td>📚 <b>LEVEL</b></td><td>Semester 5</td></tr>
+        <tr><td>🧭 <b>STREAM</b></td><td>Game &amp; App Tech</td></tr>
+        <tr><td>⚔️ <b>CLASS</b></td><td>Game Programmer</td></tr>
+        <tr><td>📍 <b>BASE</b></td><td>Indonesia 🇮🇩</td></tr>
       </table>
     </td>
   </tr>
 </table>
 
-### 🛠️ Equipped Loadout
-<p>
-  <img src="https://img.shields.io/badge/Unity-100000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
-  <img src="https://img.shields.io/badge/C%23_(OOP)-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Godot_Engine-478CBF?style=for-the-badge&logo=godot-engine&logoColor=white" alt="Godot" />
-  <img src="https://img.shields.io/badge/GDScript-355570?style=for-the-badge&logo=godot-engine&logoColor=white" alt="GDScript" />
-  <img src="https://img.shields.io/badge/Roblox_Studio-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox Studio" />
-  <img src="https://img.shields.io/badge/Luau-000080?style=for-the-badge&logo=lua&logoColor=white" alt="Luau" />
-  <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
-  <img src="https://img.shields.io/badge/Git_%26_GitHub-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-</p>
+<!-- ===================== TECH STACK ===================== -->
+## 🛠️ Equipped Loadout
+
+<div align="center">
+
+**🎮 Engines**<br/>
+<img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
+<img src="https://img.shields.io/badge/Godot_Engine-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot" />
+<img src="https://img.shields.io/badge/Roblox_Studio-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" alt="Roblox Studio" />
+
+**💻 Languages**<br/>
+<img src="https://img.shields.io/badge/C%23_(OOP)-512BD4?style=for-the-badge&logoColor=white" alt="C#" />
+<img src="https://img.shields.io/badge/GDScript-355570?style=for-the-badge&logo=godotengine&logoColor=white" alt="GDScript" />
+<img src="https://img.shields.io/badge/Luau-000080?style=for-the-badge&logo=lua&logoColor=white" alt="Luau" />
+
+**🧰 Tools**<br/>
+<img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+
+</div>
 
 ---
 
-## 🕹️ Quest Log: Featured Games
+<!-- ===================== GAMES ===================== -->
+## 🕹️ Quest Log — Featured Games
 
 <table>
   <tr>
     <th width="50%">⚔️ Oddyseus: Journey's End</th>
-    <th width="50%">🗡️ The Last Knight Of Camelot</th>
+    <th width="50%">🗡️ The Last Knight of Camelot</th>
   </tr>
   <tr>
     <td align="center">
-      <img src="https://via.placeholder.com/640x360/090d16/00f7ff?text=Oddyseus+Screenshot" alt="Oddyseus Journey's End" width="100%"/>
+      <img src="https://placehold.co/640x360/090D16/00F7FF?text=Oddyseus+Screenshot" alt="Oddyseus: Journey's End" width="100%"/>
     </td>
     <td align="center">
-  <img src="./TheLastKnightofCamelot.gif" alt="The Last Knight Of Camelot Gameplay" width="100%"/>
-</td>
-  </tr>
-  <tr>
-    <td valign="top">
-      A team-developed adventure game project exhibited at BINUS Festival. Odysseus: Journey’s End is a party-building, resource-management roguelite RPG inspired by Homer’s Odyssey. Leading your crew from Troy to Ithaca across Campaign and roguelite Dungeon modes, you manage Men and Food while battling divine threats in speed-based, turn-based combat with a 4-character role and myth-based affinity system. Acting as the <b>Game Programmer</b>, I implemented core gameplay systems, character mechanics, and OOP-based game logic.<br/><br/>
-      <code>Unity</code> • <code>C# OOP</code> • <code>Team Project</code>
-    </td>
-    <td valign="top">
-      The Last Knight: Camelot is a 2D top-down RPG in which the main character—a knight—journeys to protect his castle from monster attacks. The game currently features one world and includes a resource-based economy; players can obtain healing, while the available weaponry is limited to a single, developer-assigned weapon.<br/><br/>
-      <code>Godot Engine</code> • <code>GDScript</code> • <code>Top Down 2D RPG</code> • <code>Solo Developer</code>
+      <img src="./TheLastKnightofCamelot.gif" alt="The Last Knight of Camelot Gameplay" width="100%"/>
     </td>
   </tr>
   <tr>
-    <td align="center"><a href="LINK_REPO_ATAU_ITCH_GAME_1"><b>🎮 Read More / Play Game</b></a></td>
-    <td align="center"><a href="LINK_REPO_ATAU_ITCH_GAME_2"><b>🎮 Read More / Play Game</b></a></td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/Role-Game_Programmer-00F7FF?style=flat-square&labelColor=090D16" />
+      <img src="https://img.shields.io/badge/Team_Project-10B981?style=flat-square&labelColor=090D16" />
+      <img src="https://img.shields.io/badge/🏆_BINUS_Festival-F59E0B?style=flat-square&labelColor=090D16" />
+      <br/><br/>
+      A party-building, resource-management <b>roguelite RPG</b> inspired by Homer's <i>Odyssey</i>. Lead your crew from Troy to Ithaca across <b>Campaign</b> and roguelite <b>Dungeon</b> modes, managing Men and Food while battling divine threats in speed-based, turn-based combat with a 4-character role and myth-based affinity system.
+      <br/><br/>
+      🔧 <b>My work:</b> core gameplay systems, character mechanics, and OOP-based game logic.
+      <br/><br/>
+      <code>Unity</code> <code>C# OOP</code> <code>Roguelite</code> <code>Turn-Based</code>
+    </td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/Role-Solo_Developer-00F7FF?style=flat-square&labelColor=090D16" />
+      <br/><br/>
+      A <b>2D top-down RPG</b> where a lone knight journeys to protect his castle from monster attacks. Features one world, a resource-based economy, healing pickups, and a single developer-assigned weapon.
+      <br/><br/>
+      🔧 <b>My work:</b> everything — design, programming, and level building.
+      <br/><br/>
+      <code>Godot Engine</code> <code>GDScript</code> <code>Top-Down 2D</code> <code>RPG</code>
+    </td>
   </tr>
   <tr>
-    <td align="center"><a href="LINK_TRAILER_GAME_1"><b>🎬 Watch Trailer</b></a></td>
-    <td align="center"><a href="LINK_TRAILER_GAME_2"><b>🎬 Watch Trailer</b></a></td>
+    <td align="center">
+      <a href="LINK_REPO_ATAU_ITCH_GAME_1"><img src="https://img.shields.io/badge/▶_Play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
+      <a href="LINK_TRAILER_GAME_1"><img src="https://img.shields.io/badge/🎬_Trailer-FF0000?style=for-the-badge" /></a>
+    </td>
+    <td align="center">
+      <a href="LINK_REPO_ATAU_ITCH_GAME_2"><img src="https://img.shields.io/badge/▶_Play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
+      <a href="LINK_TRAILER_GAME_2"><img src="https://img.shields.io/badge/🎬_Trailer-FF0000?style=for-the-badge" /></a>
+    </td>
   </tr>
 </table>
 
@@ -118,81 +134,102 @@
 
 <table>
   <tr>
-    <th width="50%"> Lone Wolf 🐺 </th>
-    <th width="50%"> Last Mile 👻 </th>
+    <th width="50%">🐺 Lone Wolf</th>
+    <th width="50%">👻 Last Mile</th>
   </tr>
   <tr>
-   <td align="center">
-  <img src="LoneWolf V1.gif" alt="LoneWolf - Gameplay" width="100%"/>
-</td>
-   <td align="center">
-  <img src="./Last%20Mile%20Gameplay.gif" alt="Last Mile Gameplay" width="100%"/>
-</td>
-  </tr>
-  <tr>
-    <td valign="top">
-     A lone wanderer, a quiet village, and an island arena that bites back. Lone Wolf is a top-down pixel-art action RPG about sharp, readable combat. Parry skeletons, dodge slime fire, survive the waves, and break the posture of Akagane, the Crimson Warlord. <br/><br/>
-      <code>Unity / Godot</code> • <code>Serious Game</code> • <code>Survival</code>
+    <td align="center">
+      <img src="./LoneWolf%20V1.gif" alt="Lone Wolf Gameplay" width="100%"/>
     </td>
-    <td valign="top">
-      <i>Four tires. Four haunted places. One road home.
-
-Stranded on a dark forest road, you find your tires stolen and a letter saying where they're hidden. Search a cave, a hospital, an abandoned house and a forest cabin, each haunted by an Indonesian ghost. The Butcher stalks you between them.
-
-Hide, stay quiet, and run when your heartbeat starts racing.
-
-Best with headphones.</i><br/><br/>
-      <code>Roblox Studio</code> • <code>Luau</code> • <code>Gameplay Logic</code>
+    <td align="center">
+      <img src="./Last%20Mile%20Gameplay.gif" alt="Last Mile Gameplay" width="100%"/>
     </td>
   </tr>
   <tr>
-    <td align="center"><a href="LINK_REPO_ATAU_ITCH_GAME_3"><b>🎮 Read More / Play Game</b></a></td>
-    <td align="center"><a href="LINK_REPO_ATAU_ITCH_GAME_4"><b>🎮 Read More / Play Game</b></a></td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/Role-Solo_Developer-00F7FF?style=flat-square&labelColor=090D16" />
+      <br/><br/>
+      <i>A lone wanderer, a quiet village, and an island arena that bites back.</i>
+      <br/><br/>
+      A <b>top-down pixel-art action RPG</b> about sharp, readable combat. Parry skeletons, dodge slime fire, survive the waves, and break the posture of <b>Akagane, the Crimson Warlord</b>.
+      <br/><br/>
+      <code>Godot Engine</code> <code>GDScript</code> <code>Action RPG</code> <code>Serious Game</code>
+    </td>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/Role-Solo_Developer-00F7FF?style=flat-square&labelColor=090D16" />
+      <br/><br/>
+      <i>Four tires. Four haunted places. One road home.</i>
+      <br/><br/>
+      Stranded on a dark forest road, you find your tires stolen and a letter saying where they're hidden. Search a cave, a hospital, an abandoned house, and a forest cabin, each haunted by an <b>Indonesian ghost</b>, while <b>The Butcher</b> stalks you between them. Hide, stay quiet, and run when your heartbeat starts racing.
+      <br/><br/>
+      🎧 <i>Best with headphones.</i>
+      <br/><br/>
+      <code>Roblox Studio</code> <code>Luau</code> <code>Horror</code> <code>Gameplay Logic</code>
+    </td>
   </tr>
   <tr>
-    <td align="center"><a href="LINK_TRAILER_GAME_3"><b>🎬 Watch Trailer</b></a></td>
-    <td align="center"><a href="LINK_TRAILER_GAME_4"><b>🎬 Watch Trailer</b></a></td>
+    <td align="center">
+      <a href="LINK_REPO_ATAU_ITCH_GAME_3"><img src="https://img.shields.io/badge/▶_Play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
+      <a href="LINK_TRAILER_GAME_3"><img src="https://img.shields.io/badge/🎬_Trailer-FF0000?style=for-the-badge" /></a>
+    </td>
+    <td align="center">
+      <a href="LINK_REPO_ATAU_ITCH_GAME_4"><img src="https://img.shields.io/badge/▶_Play_on_Roblox-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" /></a>
+      <a href="LINK_TRAILER_GAME_4"><img src="https://img.shields.io/badge/🎬_Trailer-FF0000?style=for-the-badge" /></a>
+    </td>
   </tr>
 </table>
 
 ---
 
-## 📜 Game Design Documents (GDD)
+<!-- ===================== GDD ===================== -->
+## 📜 Game Design Documents
+
+| # | Document | Genre / Engine | Role | Link |
+|:-:|:--|:--|:--|:-:|
+| **01** | ⚔️ **Oddyseus: Journey's End** | Roguelite RPG · Unity (C#) | Game Programmer | [📄 Open GDD](LINK_GDD_1) |
+| **02** | 🗡️ **The Last Knight of Camelot** | 2D RPG · Godot Engine | Game Designer & Developer | [📄 Open GDD](https://docs.google.com/document/d/1rGrNHMCa2-Gxga-Cb3QtVqwE130dbatTuyC7lKR07ak/edit?usp=sharing) |
+| **03** | 🐺 **Lone Wolf** | Action RPG · Serious Game | Game Designer & Developer | [📄 Open GDD](https://docs.google.com/document/d/1yt4N3GxEexi7qziuv3MC_DR7ghOgB6GnRbLyYkFEmtw/edit?usp=sharing) |
+| **04** | 👻 **Last Mile** | Horror · Roblox (Luau) | Game Designer & Developer | [📄 Open GDD](LINK_GDD_4) |
+
+---
+
+<!-- ===================== GITHUB STATS ===================== -->
+## 📈 Activity
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AceSaga99&show_icons=true&hide_border=true&bg_color=090D16&title_color=00F7FF&icon_color=10B981&text_color=E5E7EB" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AceSaga99&layout=compact&hide_border=true&bg_color=090D16&title_color=00F7FF&text_color=E5E7EB" alt="Top Languages" />
+</div>
+
+---
+
+<!-- ===================== CONTACT ===================== -->
+## 📬 Insert Coin — Contact Info
+
+<div align="center">
+
+Open to **internships, junior game programmer roles, game jams, and collaborations**. Feel free to reach out!
 
 <table>
   <tr>
-    <th width="6%">#</th>
-    <th width="36%">Document Title</th>
-    <th width="22%">Genre / Engine</th>
-    <th width="18%">Role</th>
-    <th width="18%">Action</th>
-  </tr>
-  <tr>
-    <td align="center"><b>01</b></td>
-    <td><b>Oddyseus: Journey's End — GDD</b></td>
-    <td>Adventure / Unity (C#)</td>
-    <td>Game Programmer</td>
-    <td align="center"><a href="LINK_GDD_1"><b>📄 Open GDD</b></a></td>
-  </tr>
-  <tr>
-    <td align="center"><b>02</b></td>
-    <td><b>The Last Knight of Camelot — GDD</b></td>
-    <td>2D RPG / Godot Engine</td>
-    <td>Game Designer & Game Developer</td>
-    <td align="center"><a href="https://docs.google.com/document/d/1rGrNHMCa2-Gxga-Cb3QtVqwE130dbatTuyC7lKR07ak/edit?usp=sharing"><b>📄 Open GDD</b></a></td>
-  </tr>
-  <tr>
-    <td align="center"><b>03</b></td>
-    <td><b>Lone Wolf — GDD</b></td>
-    <td>Survival / Serious Game</td>
-    <td>Game Designer & Game Developer</td>
-    <td align="center"><a href="https://docs.google.com/document/d/1yt4N3GxEexi7qziuv3MC_DR7ghOgB6GnRbLyYkFEmtw/edit?usp=sharing"><b>📄 Open GDD</b></a></td>
-  </tr>
-  <tr>
-    <td align="center"><b>04</b></td>
-    <td><b>Last Mile — GDD</b></td>
-    <td>Horror / Roblox (Luau)</td>
-    <td>Game Designer & Game Developer</td>
-    <td align="center"><a href="LINK_GDD_4"><b>📄 Open GDD</b></a></td>
+    <td align="center" width="50%">
+      <a href="mailto:stevenwilliam6011@gmail.com">
+        <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+      </a>
+      <br/>
+      <sub><b>stevenwilliam6011@gmail.com</b></sub>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://www.linkedin.com/in/steven-william-168033440/">
+        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" />
+      </a>
+      <br/>
+      <sub><b>Steven William</b></sub>
+    </td>
   </tr>
 </table>
+
+</div>
+
+<!-- ===================== FOOTER ===================== -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:0E2A3A,100:090D16&height=120&section=footer&text=GAME%20OVER%3F%20%E2%80%94%20PRESS%20START%20TO%20CONTINUE&fontSize=16&fontColor=FFFFFF&fontAlignY=70" width="100%" alt="Footer" />
