@@ -7,7 +7,9 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/●_PLAYER_1_READY-OPEN_FOR_GAME_DEV_ROLES-10B981?style=for-the-badge&labelColor=090D16" alt="Player Ready" />
+<img src="https://img.shields.io/badge/●_PLAYER_1_READY-LOOKING_FOR_INTERNSHIP_%2F_WORK-10B981?style=for-the-badge&labelColor=090D16" alt="Looking for Internship / Work" />
+<br/>
+<img src="https://img.shields.io/badge/🎮_ROLE-GAME_DEV_•_GAME_PROGRAMMER_•_GAME_DESIGNER-0E7490?style=for-the-badge&labelColor=090D16" alt="Role: Game Dev, Game Programmer, Game Designer" />
 
 <br/><br/>
 
@@ -38,7 +40,7 @@
         I have hands-on experience shipping projects in <b>Unity</b>, <b>Godot Engine</b>, and <b>Roblox Studio</b>.
       </p>
       <p>
-        🎯 <b>Currently:</b> looking for game programming internship / junior roles.
+        🎯 <b>Currently:</b> looking for an <b>internship / work</b> as a <b>Game Developer, Game Programmer, or Game Designer</b>.
       </p>
     </td>
     <td width="42%" valign="top">
