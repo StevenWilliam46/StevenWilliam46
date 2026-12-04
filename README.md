@@ -98,9 +98,9 @@
   </tr>
   <tr>
     <td valign="top">
-      <img src="https://img.shields.io/badge/Role-Game_Programmer-00F7FF?style=flat-square&labelColor=090D16" />
-      <img src="https://img.shields.io/badge/Team_Project-10B981?style=flat-square&labelColor=090D16" />
-      <img src="https://img.shields.io/badge/🏆_BINUS_Festival-F59E0B?style=flat-square&labelColor=090D16" />
+      <img src="https://img.shields.io/badge/Role-Game_Programmer-0E7490?style=flat-square&labelColor=0B0F17" />
+      <img src="https://img.shields.io/badge/Team_Project-047857?style=flat-square&labelColor=0B0F17" />
+      <img src="https://img.shields.io/badge/🏆_BINUS_Festival-B45309?style=flat-square&labelColor=0B0F17" />
       <br/><br/>
       A party-building, resource-management <b>roguelite RPG</b> inspired by Homer's <i>Odyssey</i>. Lead your crew from Troy to Ithaca across <b>Campaign</b> and roguelite <b>Dungeon</b> modes, managing Men and Food while battling divine threats in speed-based, turn-based combat with a 4-character role and myth-based affinity system.
       <br/><br/>
@@ -109,7 +109,7 @@
       <code>Unity</code> <code>C# OOP</code> <code>Roguelite</code> <code>Turn-Based</code>
     </td>
     <td valign="top">
-      <img src="https://img.shields.io/badge/Role-Solo_Developer-00F7FF?style=flat-square&labelColor=090D16" />
+      <img src="https://img.shields.io/badge/Role-Solo_Developer-0E7490?style=flat-square&labelColor=0B0F17" />
       <br/><br/>
       A <b>2D top-down RPG</b> where a lone knight journeys to protect his castle from monster attacks. Features one world, a resource-based economy, healing pickups, and a single developer-assigned weapon.
       <br/><br/>
@@ -120,12 +120,12 @@
   </tr>
   <tr>
     <td align="center">
-      <a href="LINK_REPO_ATAU_ITCH_GAME_1"><img src="https://img.shields.io/badge/▶_Play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
-      <a href="LINK_TRAILER_GAME_1"><img src="https://img.shields.io/badge/🎬_Trailer-FF0000?style=for-the-badge" /></a>
+      <a href="LINK_REPO_ATAU_ITCH_GAME_1"><img src="https://img.shields.io/badge/▶_Play-9F1239?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
+      <a href="LINK_TRAILER_GAME_1"><img src="https://img.shields.io/badge/🎬_Trailer-7F1D1D?style=for-the-badge" /></a>
     </td>
     <td align="center">
-      <a href="LINK_REPO_ATAU_ITCH_GAME_2"><img src="https://img.shields.io/badge/▶_Play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
-      <a href="LINK_TRAILER_GAME_2"><img src="https://img.shields.io/badge/🎬_Trailer-FF0000?style=for-the-badge" /></a>
+      <a href="LINK_REPO_ATAU_ITCH_GAME_2"><img src="https://img.shields.io/badge/▶_Play-9F1239?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
+      <a href="LINK_TRAILER_GAME_2"><img src="https://img.shields.io/badge/🎬_Trailer-7F1D1D?style=for-the-badge" /></a>
     </td>
   </tr>
 </table>
@@ -147,7 +147,7 @@
   </tr>
   <tr>
     <td valign="top">
-      <img src="https://img.shields.io/badge/Role-Solo_Developer-00F7FF?style=flat-square&labelColor=090D16" />
+      <img src="https://img.shields.io/badge/Role-Solo_Developer-0E7490?style=flat-square&labelColor=0B0F17" />
       <br/><br/>
       <i>A lone wanderer, a quiet village, and an island arena that bites back.</i>
       <br/><br/>
@@ -156,7 +156,7 @@
       <code>Godot Engine</code> <code>GDScript</code> <code>Action RPG</code> <code>Serious Game</code>
     </td>
     <td valign="top">
-      <img src="https://img.shields.io/badge/Role-Solo_Developer-00F7FF?style=flat-square&labelColor=090D16" />
+      <img src="https://img.shields.io/badge/Role-Solo_Developer-0E7490?style=flat-square&labelColor=0B0F17" />
       <br/><br/>
       <i>Four tires. Four haunted places. One road home.</i>
       <br/><br/>
@@ -169,12 +169,12 @@
   </tr>
   <tr>
     <td align="center">
-      <a href="LINK_REPO_ATAU_ITCH_GAME_3"><img src="https://img.shields.io/badge/▶_Play-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
-      <a href="LINK_TRAILER_GAME_3"><img src="https://img.shields.io/badge/🎬_Trailer-FF0000?style=for-the-badge" /></a>
+      <a href="LINK_REPO_ATAU_ITCH_GAME_3"><img src="https://img.shields.io/badge/▶_Play-9F1239?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
+      <a href="LINK_TRAILER_GAME_3"><img src="https://img.shields.io/badge/🎬_Trailer-7F1D1D?style=for-the-badge" /></a>
     </td>
     <td align="center">
-      <a href="LINK_REPO_ATAU_ITCH_GAME_4"><img src="https://img.shields.io/badge/▶_Play_on_Roblox-00A2FF?style=for-the-badge&logo=roblox&logoColor=white" /></a>
-      <a href="LINK_TRAILER_GAME_4"><img src="https://img.shields.io/badge/🎬_Trailer-FF0000?style=for-the-badge" /></a>
+      <a href="LINK_REPO_ATAU_ITCH_GAME_4"><img src="https://img.shields.io/badge/▶_Play_on_Roblox-075985?style=for-the-badge&logo=roblox&logoColor=white" /></a>
+      <a href="LINK_TRAILER_GAME_4"><img src="https://img.shields.io/badge/🎬_Trailer-7F1D1D?style=for-the-badge" /></a>
     </td>
   </tr>
 </table>
