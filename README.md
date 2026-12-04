@@ -104,6 +104,8 @@
       <img src="https://img.shields.io/badge/Role-Game_Programmer-0E7490?style=flat-square&labelColor=0B0F17" />
       <img src="https://img.shields.io/badge/Team_Project-047857?style=flat-square&labelColor=0B0F17" />
       <img src="https://img.shields.io/badge/🏆_BINUS_Festival-B45309?style=flat-square&labelColor=0B0F17" />
+      <br/>
+      🚧 <b>Status:</b> <i>Still under development</i>
       <br/><br/>
       A party-building, resource-management <b>roguelite RPG</b> inspired by Homer's <i>Odyssey</i>. Lead your crew from Troy to Ithaca across <b>Campaign</b> and roguelite <b>Dungeon</b> modes, managing Men and Food while battling divine threats in speed-based, turn-based combat with a 4-character role and myth-based affinity system.
       <br/><br/>
