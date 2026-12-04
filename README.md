@@ -131,11 +131,17 @@
   </tr>
   <tr>
     <td valign="top">
-      A space-survival serious game prototype focusing on exploration and resource management mechanics. Engineered with user-centered gamification principles to deliver engaging gameplay loops.<br/><br/>
+     A lone wanderer, a quiet village, and an island arena that bites back. Lone Wolf is a top-down pixel-art action RPG about sharp, readable combat. Parry skeletons, dodge slime fire, survive the waves, and break the posture of Akagane, the Crimson Warlord. <br/><br/>
       <code>Unity / Godot</code> • <code>Serious Game</code> • <code>Survival</code>
     </td>
     <td valign="top">
-      <i>WIP</i><br/><br/>
+      <i>Four tires. Four haunted places. One road home.
+
+Stranded on a dark forest road, you find your tires stolen and a letter saying where they're hidden. Search a cave, a hospital, an abandoned house and a forest cabin, each haunted by an Indonesian ghost. The Butcher stalks you between them.
+
+Hide, stay quiet, and run when your heartbeat starts racing.
+
+Best with headphones.</i><br/><br/>
       <code>Roblox Studio</code> • <code>Luau</code> • <code>Gameplay Logic</code>
     </td>
   </tr>
