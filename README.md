@@ -93,7 +93,7 @@
   </tr>
   <tr>
     <td align="center">
-      <img src="https://placehold.co/640x360/090D16/00F7FF?text=Oddyseus+Screenshot" alt="Oddyseus: Journey's End" width="100%"/>
+      <img src="./ODJ.png" alt="Oddyseus: Journey's End" width="100%"/>
     </td>
     <td align="center">
       <img src="./TheLastKnightofCamelot.gif" alt="The Last Knight of Camelot Gameplay" width="100%"/>
