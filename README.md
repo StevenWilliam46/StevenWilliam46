@@ -119,15 +119,15 @@
 <table>
   <tr>
     <th width="50%"> Lone Wolf 🐺 </th>
-    <th width="50%"> Last Mile </th>
+    <th width="50%"> Last Mile 👻 </th>
   </tr>
   <tr>
    <td align="center">
   <img src="LoneWolf V1.gif" alt="LoneWolf - Gameplay" width="100%"/>
 </td>
-    <td align="center">
-      <img src="https://via.placeholder.com/640x360/090d16/00f7ff?text=Roblox+Project+Screenshot" alt="Roblox Game Project" width="100%"/>
-    </td>
+   <td align="center">
+  <img src="./Last%20Mile%20Gameplay.gif" alt="Last Mile Gameplay" width="100%"/>
+</td>
   </tr>
   <tr>
     <td valign="top">
