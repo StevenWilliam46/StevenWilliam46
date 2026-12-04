@@ -210,10 +210,10 @@ Before focusing on game development, I was an **active live streamer**, which ga
     <td valign="top">
       <a href="https://www.youtube.com/@acesaga9955"><img src="https://img.shields.io/badge/YouTube%20Live-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube Live" /></a>
       <img src="https://img.shields.io/badge/Server-PRIME_Roleplay_Indonesia-0E7490?style=flat-square&labelColor=0B0F17" />
-      <img src="https://img.shields.io/badge/Status-Inactive-4B5563?style=flat-square&labelColor=0B0F17" alt="Status: Inactive" />
+      <code>⏸️ Status: Inactive</code>
       <br/><br/>
       Previously an active <b>Grand Theft Auto V</b> roleplay streamer on <b>YouTube Live</b>, playing on the <b>PRIME Roleplay Indonesia</b> server in character and interacting live with the community.<br/><br/>
-      <sub>⏸️ <i>No longer streaming.</i></sub>
+      <sub><i>No longer streaming.</i></sub>
     </td>
     <td valign="top">
       <img src="https://img.shields.io/badge/Platform-TikTok_Live-000000?style=flat-square&logo=tiktok&logoColor=white&labelColor=0B0F17" />
