@@ -74,6 +74,12 @@
 <img src="https://img.shields.io/badge/GDScript-355570?style=for-the-badge&logo=godotengine&logoColor=white" alt="GDScript" />
 <img src="https://img.shields.io/badge/Luau-000080?style=for-the-badge&logo=lua&logoColor=white" alt="Luau" />
 
+**📱 Mobile (Coursework)**<br/>
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white" alt="JSON" />
+<img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white" alt="Android Studio" />
+
 **🧰 Tools**<br/>
 <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -210,7 +216,28 @@
 ---
 
 <!-- ===================== ADDITIONAL INFO ===================== -->
-## 🎙️ Additional Information — Side Quests
+## 🧩 Additional Information — Side Quests
+
+### 📱 Mobile Programmer — Coursework
+
+<table>
+  <tr>
+    <td valign="top">
+      <img src="https://img.shields.io/badge/Course-Mobile_Hybrid_Solution-0E7490?style=flat-square&labelColor=0B0F17" />
+      <img src="https://img.shields.io/badge/BINUS_University-047857?style=flat-square&labelColor=0B0F17" />
+      <br/><br/>
+      Outside of game development, I also trained as a <b>mobile programmer</b> through the <b>Mobile Hybrid Solution</b> course at BINUS University, building apps end to end:
+      <br/><br/>
+      🎨 <b>Front End:</b> cross-platform UI with <b>Flutter</b><br/>
+      🔌 <b>Back End:</b> <b>JavaScript</b> services exchanging data in <b>JSON</b><br/>
+      🤖 <b>Tooling:</b> building, emulating, and testing in <b>Android Studio</b>
+      <br/><br/>
+      <code>Flutter</code> <code>JavaScript</code> <code>JSON</code> <code>Android Studio</code>
+    </td>
+  </tr>
+</table>
+
+### 🎙️ Live Streaming
 
 Before focusing on game development, I was an **active live streamer**, which gave me a player-side view of game design, community engagement, and what keeps an audience hooked.
 
