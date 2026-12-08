@@ -14,6 +14,7 @@
 <br/><br/>
 
 <a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/"><img src="https://img.shields.io/badge/🌐_Live_Portfolio-00F7FF?style=for-the-badge&labelColor=090D16&color=0E7490" alt="Live Portfolio Website" /></a>
+<a href="./CV-StevenWilliam.pdf"><img src="https://img.shields.io/badge/📄_Download_CV-10B981?style=for-the-badge&labelColor=090D16" alt="Download CV (PDF)" /></a>
 <a href="mailto:stevenwilliam6011@gmail.com"><img src="https://img.shields.io/badge/Email-090D16?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/steven-william-168033440/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/StevenWilliam46"><img src="https://img.shields.io/badge/GitHub-090D16?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -84,6 +85,18 @@
     </td>
   </tr>
 </table>
+
+<!-- ===================== CV ===================== -->
+## 📄 Character Sheet — Curriculum Vitae
+
+<div align="center">
+
+A one-page summary of my skills, game projects, mobile &amp; web projects, education, and certifications.
+
+<a href="./CV-StevenWilliam.pdf"><img src="https://img.shields.io/badge/📄_View_CV_(PDF)-10B981?style=for-the-badge&labelColor=090D16" alt="View CV (PDF)" /></a>
+<a href="https://github.com/StevenWilliam46/StevenWilliam46/raw/main/CV-StevenWilliam.pdf"><img src="https://img.shields.io/badge/⬇_Download_CV-0E7490?style=for-the-badge&labelColor=090D16" alt="Download CV (PDF)" /></a>
+
+</div>
 
 <!-- ===================== TECH STACK ===================== -->
 ## 🛠️ Equipped Loadout
