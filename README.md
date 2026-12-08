@@ -381,6 +381,7 @@ Outside of game development, I also build <b>mobile apps</b> and <b>web applicat
     <td colspan="2" align="center">
       <a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/projects/little-blessings.html"><img src="https://img.shields.io/badge/📖_Documentation-BE123C?style=for-the-badge&labelColor=090D16" alt="Documentation" /></a>
       <a href="https://github.com/StevenWilliam46/Little-Blessing-Project-Web"><img src="https://img.shields.io/badge/GitHub_Repo-090D16?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo" /></a>
+      <a href="https://docs.google.com/spreadsheets/d/1_VJuOeT_Wf2EFJTi46nkjasS69ChC4q9i5nRfVa3bMQ/edit?usp=sharing"><img src="https://img.shields.io/badge/📅_Gantt_Chart-34A853?style=for-the-badge&labelColor=090D16" alt="Gantt Chart" /></a>
     </td>
   </tr>
 </table>
