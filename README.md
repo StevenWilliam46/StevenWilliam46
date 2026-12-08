@@ -41,9 +41,12 @@
       🕹️ Boot screen, player card &amp; XP bar<br/>
       🏆 10 unlockable achievements (try the Konami code 👀)<br/>
       🪿 <b>Goose Avenger</b> — my bilingual (EN / ID) portfolio assistant, ask "Goose" anything about my games &amp; projects<br/>
+      🎮 Dedicated <a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/games.html"><b>Game Projects</b></a> and <a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/apps.html"><b>Web &amp; Mobile Projects</b></a> pages with filters<br/>
       📖 Full documentation pages for my mobile &amp; web projects
       <br/><br/>
       <a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/"><img src="https://img.shields.io/badge/▶_Open_Website-00F7FF?style=for-the-badge&labelColor=090D16&color=0E7490" alt="Open Website" /></a>
+      <a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/games.html"><img src="https://img.shields.io/badge/🎮_Game_Projects-7C3AED?style=for-the-badge&labelColor=090D16" alt="Game Projects page" /></a>
+      <a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/apps.html"><img src="https://img.shields.io/badge/🧩_Web_%26_Mobile_Projects-B45309?style=for-the-badge&labelColor=090D16" alt="Web and Mobile Projects page" /></a>
       <a href="https://github.com/StevenWilliam46/Portofolio-Web---Steven-WIlliam"><img src="https://img.shields.io/badge/Source-090D16?style=for-the-badge&logo=github&logoColor=white" alt="Website source code" /></a>
     </td>
   </tr>
@@ -146,6 +149,8 @@ A one-page summary of my skills, game projects, mobile &amp; web projects, educa
 
 <!-- ===================== GAMES ===================== -->
 ## 🕹️ Quest Log — Featured Games
+
+<p><a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/games.html"><img src="https://img.shields.io/badge/🎮_View_all_on_the_Game_Projects_page-7C3AED?style=for-the-badge&labelColor=090D16" alt="Open the Game Projects page" /></a></p>
 
 <table>
   <tr>
@@ -290,6 +295,8 @@ A one-page summary of my skills, game projects, mobile &amp; web projects, educa
 ### 💼 Mobile & Web Development
 
 Outside of game development, I also build <b>mobile apps</b> and <b>web applications</b> end to end, from the user interface down to the database. Part of this was trained through the <b>Mobile Hybrid Solution</b> course at BINUS University.
+
+<p><a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/apps.html"><img src="https://img.shields.io/badge/🧩_View_all_on_the_Web_%26_Mobile_Projects_page-B45309?style=for-the-badge&labelColor=090D16" alt="Open the Web and Mobile Projects page" /></a></p>
 
 <table>
   <tr>
