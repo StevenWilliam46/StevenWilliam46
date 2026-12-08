@@ -3,7 +3,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D16,50:0E2A3A,100:00F7FF&height=200&section=header&text=Steven%20William&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Game%20Programmer%20%E2%80%A2%20AceSaga99&descSize=18&descAlignY=56" width="100%" alt="Header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Steven+William+%F0%9F%91%8B;%3CGame+Programmer+%26+Developer+%2F%3E;Unity+(C%23)+%7C+Godot+(GDScript)+%7C+Roblox+(Luau)" alt="Typing Banner" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=780&lines=Hi%2C+I'm+Steven+William+%F0%9F%91%8B;%3CGame+Programmer+%26+Developer+%2F%3E;Unity+(C%23)+%7C+Godot+(GDScript)+%7C+Roblox+(Luau);Flutter+%7C+Laravel+%7C+Express+%7C+REST+API" alt="Typing Banner" />
 
 <br/>
 
@@ -13,6 +13,7 @@
 
 <br/><br/>
 
+<a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/"><img src="https://img.shields.io/badge/🌐_Live_Portfolio-00F7FF?style=for-the-badge&labelColor=090D16&color=0E7490" alt="Live Portfolio Website" /></a>
 <a href="mailto:stevenwilliam6011@gmail.com"><img src="https://img.shields.io/badge/Email-090D16?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/steven-william-168033440/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://github.com/StevenWilliam46"><img src="https://img.shields.io/badge/GitHub-090D16?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
@@ -22,6 +23,30 @@
 </div>
 
 <br/>
+
+<!-- ===================== PORTFOLIO WEBSITE ===================== -->
+## 🌐 Press Start — Portfolio Website
+
+<table>
+  <tr>
+    <td width="55%" valign="middle">
+      <a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/">
+        <img src="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/assets/img/og-thumbnail.png" alt="Steven William portfolio website" width="100%" />
+      </a>
+    </td>
+    <td width="45%" valign="top">
+      Everything on this page also lives on my <b>interactive, game-styled portfolio website</b>, online 24/7 on GitHub Pages.
+      <br/><br/>
+      🕹️ Boot screen, player card &amp; XP bar<br/>
+      🏆 10 unlockable achievements (try the Konami code 👀)<br/>
+      🪿 <b>Goose Avenger</b> — my bilingual (EN / ID) portfolio assistant, ask "Goose" anything about my games &amp; projects<br/>
+      📖 Full documentation pages for my mobile &amp; web projects
+      <br/><br/>
+      <a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/"><img src="https://img.shields.io/badge/▶_Open_Website-00F7FF?style=for-the-badge&labelColor=090D16&color=0E7490" alt="Open Website" /></a>
+      <a href="https://github.com/StevenWilliam46/Portofolio-Web---Steven-WIlliam"><img src="https://img.shields.io/badge/Source-090D16?style=for-the-badge&logo=github&logoColor=white" alt="Website source code" /></a>
+    </td>
+  </tr>
+</table>
 
 <!-- ===================== ABOUT ===================== -->
 ## 👾 Player Profile
@@ -37,7 +62,7 @@
         Whether working with a team or solo, I always take on the role of <b>Game Programmer</b>, building core game logic and interactive systems using <b>C# with OOP principles</b>, <b>Luau</b>, and <b>GDScript</b>.
       </p>
       <p>
-        I have hands-on experience shipping projects in <b>Unity</b>, <b>Godot Engine</b>, and <b>Roblox Studio</b>.
+        I have hands-on experience shipping projects in <b>Unity</b>, <b>Godot Engine</b>, and <b>Roblox Studio</b>, and I also build full-stack <b>mobile</b> and <b>web</b> apps.
       </p>
       <p>
         🎯 <b>Currently:</b> looking for an <b>internship / work</b> as a <b>Game Developer, Game Programmer, or Game Designer</b>.
@@ -53,6 +78,7 @@
         <tr><td>🎓 <b>MAJOR</b></td><td>Computer Science</td></tr>
         <tr><td>🧭 <b>STREAM</b></td><td>Game &amp; App Tech</td></tr>
         <tr><td>⚔️ <b>CLASS</b></td><td>Game Programmer</td></tr>
+        <tr><td>🕹️ <b>GAMES BUILT</b></td><td>4 · 3 Engines</td></tr>
         <tr><td>📍 <b>BASE</b></td><td>Jakarta / Bandung, Indonesia 🇮🇩</td></tr>
       </table>
     </td>
@@ -129,7 +155,11 @@
       <br/>
       🚧 <b>Status:</b> <i>Still under development</i>
       <br/><br/>
+      <i>From Troy to Ithaca — every man and every ration counts.</i>
+      <br/><br/>
       A party-building, resource-management <b>roguelite RPG</b> inspired by Homer's <i>Odyssey</i>. Lead your crew from Troy to Ithaca across <b>Campaign</b> and roguelite <b>Dungeon</b> modes, managing Men and Food while battling divine threats in speed-based, turn-based combat with a 4-character role and myth-based affinity system.
+      <br/><br/>
+      ✨ <b>Key features:</b> Campaign + roguelite Dungeon modes · Men &amp; Food resource management · Speed-based turn-based combat · 4-character roles &amp; myth affinities
       <br/><br/>
       🔧 <b>My work:</b> core gameplay systems, character mechanics, and OOP-based game logic.
       <br/><br/>
@@ -138,7 +168,11 @@
     <td valign="top">
       <img src="https://img.shields.io/badge/Role-Solo_Developer-0E7490?style=flat-square&labelColor=0B0F17" />
       <br/><br/>
+      <i>One knight. One castle. Endless monsters at the gate.</i>
+      <br/><br/>
       A <b>2D top-down RPG</b> where a lone knight journeys to protect his castle from monster attacks. Features one world, a resource-based economy, healing pickups, and a single developer-assigned weapon.
+      <br/><br/>
+      ✨ <b>Key features:</b> Resource-based economy · Healing pickups &amp; survival loop · Hand-built single world · Focused single-weapon combat
       <br/><br/>
       🔧 <b>My work:</b> everything — design, programming, and level building.
       <br/><br/>
@@ -147,12 +181,12 @@
   </tr>
   <tr>
     <td align="center">
-      <a href="LINK_REPO_ATAU_ITCH_GAME_1"><img src="https://img.shields.io/badge/▶_Play-9F1239?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
-      <a href="LINK_TRAILER_GAME_1"><img src="https://img.shields.io/badge/🎬_Trailer-7F1D1D?style=for-the-badge" /></a>
+      <img src="https://img.shields.io/badge/▶_Play-Coming_Soon-3F3F46?style=for-the-badge&labelColor=0B0F17" alt="Play: coming soon" />
+      <img src="https://img.shields.io/badge/🎬_Trailer-Coming_Soon-3F3F46?style=for-the-badge&labelColor=0B0F17" alt="Trailer: coming soon" />
     </td>
     <td align="center">
-      <a href="LINK_REPO_ATAU_ITCH_GAME_2"><img src="https://img.shields.io/badge/▶_Play-9F1239?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
-      <a href="LINK_TRAILER_GAME_2"><img src="https://img.shields.io/badge/🎬_Trailer-7F1D1D?style=for-the-badge" /></a>
+      <img src="https://img.shields.io/badge/▶_Play-Coming_Soon-3F3F46?style=for-the-badge&labelColor=0B0F17" alt="Play: coming soon" />
+      <img src="https://img.shields.io/badge/🎬_Trailer-Coming_Soon-3F3F46?style=for-the-badge&labelColor=0B0F17" alt="Trailer: coming soon" />
     </td>
   </tr>
 </table>
@@ -180,6 +214,10 @@
       <br/><br/>
       A <b>top-down pixel-art action RPG</b> about sharp, readable combat. Parry skeletons, dodge slime fire, survive the waves, and break the posture of <b>Akagane, the Crimson Warlord</b>.
       <br/><br/>
+      ✨ <b>Key features:</b> Parry &amp; posture-break combat · Wave survival arena · Boss fight: Akagane, the Crimson Warlord · Pixel-art top-down world
+      <br/><br/>
+      🔧 <b>My work:</b> everything — design, programming, and level building.
+      <br/><br/>
       <code>Godot Engine</code> <code>GDScript</code> <code>Action RPG</code> <code>Serious Game</code>
     </td>
     <td valign="top">
@@ -189,19 +227,21 @@
       <br/><br/>
       Stranded on a dark forest road, you find your tires stolen and a letter saying where they're hidden. Search a cave, a hospital, an abandoned house, and a forest cabin, each haunted by an <b>Indonesian ghost</b>, while <b>The Butcher</b> stalks you between them. Hide, stay quiet, and run when your heartbeat starts racing.
       <br/><br/>
-      🎧 <i>Best with headphones.</i>
+      ✨ <b>Key features:</b> 4 haunted locations, 4 Indonesian ghosts · The Butcher: roaming stalker AI · Hide / stealth / heartbeat tension system
+      <br/><br/>
+      🔧 <b>My work:</b> everything — design, programming, and level building. 🎧 <i>Best with headphones.</i>
       <br/><br/>
       <code>Roblox Studio</code> <code>Luau</code> <code>Horror</code> <code>Gameplay Logic</code>
     </td>
   </tr>
   <tr>
     <td align="center">
-      <a href="LINK_REPO_ATAU_ITCH_GAME_3"><img src="https://img.shields.io/badge/▶_Play-9F1239?style=for-the-badge&logo=itchdotio&logoColor=white" /></a>
-      <a href="LINK_TRAILER_GAME_3"><img src="https://img.shields.io/badge/🎬_Trailer-7F1D1D?style=for-the-badge" /></a>
+      <img src="https://img.shields.io/badge/▶_Play-Coming_Soon-3F3F46?style=for-the-badge&labelColor=0B0F17" alt="Play: coming soon" />
+      <img src="https://img.shields.io/badge/🎬_Trailer-Coming_Soon-3F3F46?style=for-the-badge&labelColor=0B0F17" alt="Trailer: coming soon" />
     </td>
     <td align="center">
-      <a href="LINK_REPO_ATAU_ITCH_GAME_4"><img src="https://img.shields.io/badge/▶_Play_on_Roblox-075985?style=for-the-badge&logo=roblox&logoColor=white" /></a>
-      <a href="LINK_TRAILER_GAME_4"><img src="https://img.shields.io/badge/🎬_Trailer-7F1D1D?style=for-the-badge" /></a>
+      <img src="https://img.shields.io/badge/▶_Play_on_Roblox-Coming_Soon-3F3F46?style=for-the-badge&labelColor=0B0F17" alt="Play on Roblox: coming soon" />
+      <img src="https://img.shields.io/badge/🎬_Trailer-Coming_Soon-3F3F46?style=for-the-badge&labelColor=0B0F17" alt="Trailer: coming soon" />
     </td>
   </tr>
 </table>
@@ -213,19 +253,19 @@
 
 | # | Document | Genre / Engine | Role | Link |
 |:-:|:--|:--|:--|:-:|
-| **01** | ⚔️ **Oddyseus: Journey's End** | Roguelite RPG · Unity (C#) | Game Programmer | [📄 Open GDD](LINK_GDD_1) |
+| **01** | ⚔️ **Oddyseus: Journey's End** | Roguelite RPG · Unity (C#) | Game Programmer | 🔒 Coming soon |
 | **02** | 🗡️ **The Last Knight of Camelot** | 2D RPG · Godot Engine | Game Designer & Developer | [📄 Open GDD](https://docs.google.com/document/d/1rGrNHMCa2-Gxga-Cb3QtVqwE130dbatTuyC7lKR07ak/edit?usp=sharing) |
 | **03** | 🐺 **Lone Wolf** | Action RPG · Serious Game | Game Designer & Developer | [📄 Open GDD](https://docs.google.com/document/d/1yt4N3GxEexi7qziuv3MC_DR7ghOgB6GnRbLyYkFEmtw/edit?usp=sharing) |
-| **04** | 👻 **Last Mile** | Horror · Roblox (Luau) | Game Designer & Developer | [📄 Open GDD](LINK_GDD_4) |
+| **04** | 👻 **Last Mile** | Horror · Roblox (Luau) | Game Designer & Developer | 🔒 Coming soon |
 
 ---
 
 <!-- ===================== ACTIVITY ===================== -->
-## 📈 Activity
+## 📈 Activity — Commit Streak
 
 <div align="center">
   <a href="https://github.com/StevenWilliam46">
-    <img src="./assets/activity.svg" alt="GitHub activity of StevenWilliam46" width="100%" />
+    <img src="https://ghchart.rshah.org/00C2CC/StevenWilliam46" alt="GitHub contribution chart of StevenWilliam46" width="100%" />
   </a>
 </div>
 
@@ -269,6 +309,69 @@ Outside of game development, I also build <b>mobile apps</b> and <b>web applicat
   </tr>
 </table>
 
+### 📱 Featured Mobile Project — Honkai Star Retail
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/projects/honkai-star-retail.html#screens">
+        <img src="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/assets/img/hsr/catalog.webp" alt="Honkai Star Retail shop screen" width="31%" />
+        <img src="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/assets/img/hsr/product.webp" alt="Honkai Star Retail product screen" width="31%" />
+        <img src="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/assets/img/hsr/admin-dashboard.webp" alt="Honkai Star Retail admin dashboard" width="31%" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Flutter_+_Express-B45309?style=flat-square&labelColor=0B0F17" />
+      <img src="https://img.shields.io/badge/Solo_·_Full_Stack-0E7490?style=flat-square&labelColor=0B0F17" />
+      <br/><br/>
+      <i>"The supply shop for every Trailblazer."</i>
+      <br/><br/>
+      A full-stack shop app themed on <i>Honkai: Star Rail</i>, built solo for the <b>Mobile Hybrid Solution</b> lab. Users browse items, fill a cart, check out and track orders; admins get a sales dashboard, product CRUD and order processing — all powered by a <b>Node.js / Express REST API</b> with <b>JWT</b> login.
+      <br/><br/>
+      👥 <b>2</b> roles · 🔌 <b>17</b> API endpoints · 🗂️ <b>6</b> item types · ✅ <b>8</b> API tests
+      <br/><br/>
+      <code>Flutter</code> <code>Dart</code> <code>Provider</code> <code>Node.js</code> <code>Express</code> <code>JWT</code> <code>REST API</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/projects/honkai-star-retail.html"><img src="https://img.shields.io/badge/📖_Documentation-B45309?style=for-the-badge&labelColor=090D16" alt="Documentation" /></a>
+      <a href="https://github.com/StevenWilliam46/Honkai-Star-Retail-Front-End"><img src="https://img.shields.io/badge/GitHub_Repo-090D16?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo" /></a>
+      <a href="https://docs.google.com/spreadsheets/d/10ytgIGlo-Fc9NKKyZazzGCdeAbrK_QrrHU8yj6_68ec/edit?usp=sharing"><img src="https://img.shields.io/badge/📅_Gantt_Chart-34A853?style=for-the-badge&labelColor=090D16" alt="Gantt Chart" /></a>
+    </td>
+  </tr>
+</table>
+
+### 🌐 Featured Web Project — Little Blessings
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/projects/little-blessings.html#screens">
+        <img src="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/assets/img/lb/home.webp" alt="Little Blessings home page" width="100%" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <img src="https://img.shields.io/badge/Laravel_+_Express-BE123C?style=flat-square&labelColor=0B0F17" />
+      <img src="https://img.shields.io/badge/Full_Stack-0E7490?style=flat-square&labelColor=0B0F17" />
+      <br/><br/>
+      <i>"One link for every gift, angpao and wish."</i>
+      <br/><br/>
+      A full-stack website for celebrating a newborn. Family and friends send a <b>digital angpao</b>, pick gifts from a <b>marketplace-style wishlist</b> and leave wishes; the parents see everything in an <b>admin dashboard</b>. Plain HTML/CSS/JS on the front, with <b>two interchangeable REST backends</b> — <b>Laravel (PHP)</b> and <b>Express (Node.js)</b> — on <b>MySQL</b> or <b>PostgreSQL</b>.
+      <br/><br/>
+      🔌 <b>2</b> backends · 🗄️ <b>2</b> databases · 🔗 <b>11</b> API endpoints · 🗂️ <b>7</b> DB tables
+      <br/><br/>
+      <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>PHP</code> <code>Laravel</code> <code>Node.js</code> <code>Express</code> <code>MySQL</code> <code>PostgreSQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/projects/little-blessings.html"><img src="https://img.shields.io/badge/📖_Documentation-BE123C?style=for-the-badge&labelColor=090D16" alt="Documentation" /></a>
+      <a href="https://github.com/StevenWilliam46/Little-Blessing-Project-Web"><img src="https://img.shields.io/badge/GitHub_Repo-090D16?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Repo" /></a>
+    </td>
+  </tr>
+</table>
+
 ### 🎙️ Live Streaming
 
 Before focusing on game development, I was an **active live streamer**, which gave me a player-side view of game design, community engagement, and what keeps an audience hooked.
@@ -307,19 +410,26 @@ Open to **internships, junior game programmer roles, game jams, and collaboratio
 
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="mailto:stevenwilliam6011@gmail.com">
         <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
       </a>
       <br/>
       <sub><b>stevenwilliam6011@gmail.com</b></sub>
     </td>
-    <td align="center" width="50%">
+    <td align="center" width="33%">
       <a href="https://www.linkedin.com/in/steven-william-168033440/">
         <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logoColor=white" alt="LinkedIn" />
       </a>
       <br/>
       <sub><b>Steven William</b></sub>
+    </td>
+    <td align="center" width="33%">
+      <a href="https://stevenwilliam46.github.io/Portofolio-Web---Steven-WIlliam/">
+        <img src="https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logoColor=white" alt="Portfolio Website" />
+      </a>
+      <br/>
+      <sub><b>Live portfolio website</b></sub>
     </td>
   </tr>
 </table>
