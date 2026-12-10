@@ -154,12 +154,12 @@ A one-page summary of my skills, game projects, mobile &amp; web projects, educa
 
 <table>
   <tr>
-    <th width="50%">⚔️ Oddyseus: Journey's End</th>
+    <th width="50%">⚔️ <a href="https://takamorisubaru.itch.io/oddyseus-journeys-end">Oddyseus: Journey's End</a></th>
     <th width="50%">🗡️ The Last Knight of Camelot</th>
   </tr>
   <tr>
     <td align="center">
-      <img src="./ODJ.png" alt="Oddyseus: Journey's End" width="100%"/>
+      <a href="https://takamorisubaru.itch.io/oddyseus-journeys-end"><img src="./ODJ.png" alt="Oddyseus: Journey's End" width="100%"/></a>
     </td>
     <td align="center">
       <img src="./TheLastKnightofCamelot.gif" alt="The Last Knight of Camelot Gameplay" width="100%"/>
@@ -271,7 +271,7 @@ A one-page summary of my skills, game projects, mobile &amp; web projects, educa
 
 | # | Document | Genre / Engine | Role | Link |
 |:-:|:--|:--|:--|:-:|
-| **01** | ⚔️ **Oddyseus: Journey's End** | Roguelite RPG · Unity (C#) | Game Programmer | 🔒 Coming soon |
+| **01** | ⚔️ **[Oddyseus: Journey's End](https://takamorisubaru.itch.io/oddyseus-journeys-end)** | Roguelite RPG · Unity (C#) | Game Programmer | 🔒 Coming soon |
 | **02** | 🗡️ **The Last Knight of Camelot** | 2D RPG · Godot Engine | Game Designer & Developer | [📄 Open GDD](https://docs.google.com/document/d/1rGrNHMCa2-Gxga-Cb3QtVqwE130dbatTuyC7lKR07ak/edit?usp=sharing) |
 | **03** | 🐺 **Lone Wolf** | Action RPG · Serious Game | Game Designer & Developer | [📄 Open GDD](https://docs.google.com/document/d/1yt4N3GxEexi7qziuv3MC_DR7ghOgB6GnRbLyYkFEmtw/edit?usp=sharing) |
 | **04** | 👻 **Last Mile** | Horror · Roblox (Luau) | Game Designer & Developer | 🔒 Coming soon |
