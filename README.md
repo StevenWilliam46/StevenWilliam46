@@ -199,7 +199,7 @@ A one-page summary of my skills, game projects, mobile &amp; web projects, educa
   </tr>
   <tr>
     <td align="center">
-      <img src="https://img.shields.io/badge/▶_Play-Coming_Soon-3F3F46?style=for-the-badge&labelColor=0B0F17" alt="Play: coming soon" />
+      <a href="https://takamorisubaru.itch.io/oddyseus-journeys-end"><img src="https://img.shields.io/badge/▶_Play_on_itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white&labelColor=0B0F17" alt="Play Oddyseus on itch.io" /></a>
       <img src="https://img.shields.io/badge/🎬_Trailer-Coming_Soon-3F3F46?style=for-the-badge&labelColor=0B0F17" alt="Trailer: coming soon" />
     </td>
     <td align="center">
