@@ -155,7 +155,7 @@ A one-page summary of my skills, game projects, mobile &amp; web projects, educa
 <table>
   <tr>
     <th width="50%">⚔️ <a href="https://takamorisubaru.itch.io/oddyseus-journeys-end">Oddyseus: Journey's End</a></th>
-    <th width="50%">🗡️ The Last Knight of Camelot</th>
+    <th width="50%">🗡️ <a href="https://acesaga99.itch.io/thelastknightofcamelot">The Last Knight of Camelot</a></th>
   </tr>
   <tr>
     <td align="center">
@@ -203,7 +203,7 @@ A one-page summary of my skills, game projects, mobile &amp; web projects, educa
       <img src="https://img.shields.io/badge/🎬_Trailer-Coming_Soon-3F3F46?style=for-the-badge&labelColor=0B0F17" alt="Trailer: coming soon" />
     </td>
     <td align="center">
-      <img src="https://img.shields.io/badge/▶_Play-Coming_Soon-3F3F46?style=for-the-badge&labelColor=0B0F17" alt="Play: coming soon" />
+      <a href="https://acesaga99.itch.io/thelastknightofcamelot"><img src="https://img.shields.io/badge/▶_Play_on_itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white&labelColor=0B0F17" alt="Play The Last Knight of Camelot on itch.io" /></a>
       <img src="https://img.shields.io/badge/🎬_Trailer-Coming_Soon-3F3F46?style=for-the-badge&labelColor=0B0F17" alt="Trailer: coming soon" />
     </td>
   </tr>
