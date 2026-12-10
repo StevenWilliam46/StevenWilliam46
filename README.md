@@ -213,7 +213,7 @@ A one-page summary of my skills, game projects, mobile &amp; web projects, educa
 
 <table>
   <tr>
-    <th width="50%">🐺 Lone Wolf</th>
+    <th width="50%">🐺 <a href="https://acesaga99.itch.io/lone-wolf">Lone Wolf</a></th>
     <th width="50%">👻 Last Mile</th>
   </tr>
   <tr>
@@ -254,7 +254,7 @@ A one-page summary of my skills, game projects, mobile &amp; web projects, educa
   </tr>
   <tr>
     <td align="center">
-      <img src="https://img.shields.io/badge/▶_Play-Coming_Soon-3F3F46?style=for-the-badge&labelColor=0B0F17" alt="Play: coming soon" />
+      <a href="https://acesaga99.itch.io/lone-wolf"><img src="https://img.shields.io/badge/▶_Play_on_itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white&labelColor=0B0F17" alt="Play Lone Wolf on itch.io" /></a>
       <img src="https://img.shields.io/badge/🎬_Trailer-Coming_Soon-3F3F46?style=for-the-badge&labelColor=0B0F17" alt="Trailer: coming soon" />
     </td>
     <td align="center">
