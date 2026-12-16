@@ -179,7 +179,7 @@ A one-page summary of my skills, game projects, mobile &amp; web projects, educa
       <br/><br/>
       ✨ <b>Key features:</b> Campaign + roguelite Dungeon modes · Men &amp; Food resource management · Speed-based turn-based combat · 4-character roles &amp; myth affinities
       <br/><br/>
-      🔧 <b>My work:</b> core gameplay systems, character mechanics, and OOP-based game logic.
+      🔧 <b>My work:</b> core gameplay systems, character mechanics, and game logic.
       <br/><br/>
       <code>Unity</code> <code>C# OOP</code> <code>Roguelite</code> <code>Turn-Based</code>
     </td>
@@ -192,7 +192,7 @@ A one-page summary of my skills, game projects, mobile &amp; web projects, educa
       <br/><br/>
       ✨ <b>Key features:</b> Resource-based economy · Healing pickups &amp; survival loop · Hand-built single world · Focused single-weapon combat
       <br/><br/>
-      🔧 <b>My work:</b> everything — design, programming, and level building.
+      🔧 <b>My work:</b> Programming, and Level building.
       <br/><br/>
       <code>Godot Engine</code> <code>GDScript</code> <code>Top-Down 2D</code> <code>RPG</code>
     </td>
@@ -234,7 +234,7 @@ A one-page summary of my skills, game projects, mobile &amp; web projects, educa
       <br/><br/>
       ✨ <b>Key features:</b> Parry &amp; posture-break combat · Wave survival arena · Boss fight: Akagane, the Crimson Warlord · Pixel-art top-down world
       <br/><br/>
-      🔧 <b>My work:</b> everything — design, programming, and level building.
+      🔧 <b>My work:</b> Design, programming, and level building.
       <br/><br/>
       <code>Godot Engine</code> <code>GDScript</code> <code>Action RPG</code> <code>Serious Game</code>
     </td>
@@ -247,7 +247,7 @@ A one-page summary of my skills, game projects, mobile &amp; web projects, educa
       <br/><br/>
       ✨ <b>Key features:</b> 4 haunted locations, 4 Indonesian ghosts · The Butcher: roaming stalker AI · Hide / stealth / heartbeat tension system
       <br/><br/>
-      🔧 <b>My work:</b> everything — design, programming, and level building. 🎧 <i>Best with headphones.</i>
+      🔧 <b>My work:</b> Design, programming, and level building. 🎧 <i>Best with headphones.</i>
       <br/><br/>
       <code>Roblox Studio</code> <code>Luau</code> <code>Horror</code> <code>Gameplay Logic</code>
     </td>
