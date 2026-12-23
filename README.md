@@ -192,7 +192,7 @@ A one-page summary of my skills, game projects, mobile &amp; web projects, educa
       <br/><br/>
       ✨ <b>Key features:</b> Resource-based economy · Healing pickups &amp; survival loop · Hand-built single world · Focused single-weapon combat
       <br/><br/>
-      🔧 <b>My work:</b> Desing, Programming, and Level building.
+      🔧 <b>My work:</b> Design, Programming, and Level building.
       <br/><br/>
       <code>Godot Engine</code> <code>GDScript</code> <code>Top-Down 2D</code> <code>RPG</code>
     </td>
