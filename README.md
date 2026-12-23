@@ -159,7 +159,7 @@ A one-page summary of my skills, game projects, mobile &amp; web projects, educa
   </tr>
   <tr>
     <td align="center">
-      <a href="https://takamorisubaru.itch.io/oddyseus-journeys-end"><img src="./ODJ.png" alt="Oddyseus: Journey's End" width="100%"/></a>
+      <a href="https://takamorisubaru.itch.io/oddyseus-journeys-end"><img src="./OddyseusTrailer.gif" alt="Oddyseus: Journey's End Trailer" width="100%"/></a>
     </td>
     <td align="center">
       <img src="./TheLastKnightofCamelot.gif" alt="The Last Knight of Camelot Gameplay" width="100%"/>
